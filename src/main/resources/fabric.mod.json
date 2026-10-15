@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "durabilityguard",
+  "version": "${version}",
+  "name": "Durability Guard",
+  "description": "Highlights tools and armour in red when they are close to breaking, and can lower and lock a nearly-broken held item until it is repaired.",
+  "authors": ["codedcells"],
+  "license": "MIT",
+  "icon": "assets/durabilityguard/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.durabilityguard.DurabilityGuardClient"],
+    "modmenu": ["dev.durabilityguard.compat.ModMenuIntegration"]
+  },
+  "mixins": ["durabilityguard.mixins.json"],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
