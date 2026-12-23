@@ -29,7 +29,7 @@ public abstract class FirstPersonHandsAndItemsMixin {
 
     @ModifyArg(
         method = "tick",
-        at = @At(value = "INVOKE", target = "Lnet/minecraft/util/Mth;clamp(FFF)F", ordinal = 2),
+        at = @At(value = "INVOKE", target = "Ljava/lang/Math;clamp(FFF)F", ordinal = 2),
         index = 0,
         require = 0
     )
@@ -40,7 +40,7 @@ public abstract class FirstPersonHandsAndItemsMixin {
 
     @ModifyArg(
         method = "tick",
-        at = @At(value = "INVOKE", target = "Lnet/minecraft/util/Mth;clamp(FFF)F", ordinal = 3),
+        at = @At(value = "INVOKE", target = "Ljava/lang/Math;clamp(FFF)F", ordinal = 3),
         index = 0,
         require = 0
     )

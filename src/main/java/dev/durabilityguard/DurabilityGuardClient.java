@@ -107,7 +107,7 @@ public class DurabilityGuardClient implements ClientModInitializer {
         }
 
         if (newlyWarned) {
-            minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.NOTE_BLOCK_BASS.value(), 0.6f, 1.0f));
+            minecraft.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.NOTE_BLOCK_BASS, 0.6f, 1.0f));
         }
     }
 }

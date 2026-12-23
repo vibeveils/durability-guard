@@ -1,4 +1,4 @@
-# Durability Guard (Fabric, Minecraft 26.3)
+# Durability Guard (Fabric, Minecraft 26.4 and 26.4.1)
 
 Client-side mod that warns you before a tool, weapon or armour piece breaks.
 
@@ -14,13 +14,13 @@ Client-side mod that warns you before a tool, weapon or armour piece breaks.
 
 Open from **Mod Menu** (Config button) or bind *Open Durability Guard options* in Controls.
 
-| Page | Settings |
+| Tab | Settings |
 |---|---|
-| Warning | Master on/off, warn at ≤ X % remaining, and/or ≤ N uses left (0 = off), renamed items only, and on/off for each kind of highlight, pulse and sound |
-| Safety lock | On/off, lock at ≤ X % and/or ≤ N uses left |
-| Tools | On/off per type: swords, pickaxes, axes, shovels, hoes, spears, maces, tridents, bows, crossbows, shears, fishing rods, flint and steel, brushes, shields, other |
-| Armour | On/off per type: helmets, chestplates, leggings, boots, elytra, other |
-| Materials | On/off per material: wood, stone, copper, iron, gold, diamond, netherite, leather, chainmail, turtle shell, other / modded |
+| Warnings | Master on/off, named items only, warn at ≤ X % and/or ≤ N uses left (0 = off), and on/off for each kind of highlight, pulsing and sound |
+| Lock | Safety lock on/off, lock at ≤ X % and/or ≤ N uses left |
+| Tools | Tick which types to watch: swords, pickaxes, axes, shovels, hoes, spears, maces, tridents, bows, crossbows, shears, fishing rods, flint and steel, brushes, shields, other |
+| Armour | Tick which types to watch: helmets, chestplates, leggings, boots, elytra, other |
+| Materials | Tick which materials to watch: wood, stone, copper, iron, gold, diamond, netherite, leather, chainmail, turtle shell, other / modded |
 
 Settings are saved to `config/durabilityguard.json`. Type and material filters apply to both the warning and the lock.
 
@@ -32,7 +32,7 @@ Requires **JDK 25**.
 ./gradlew build
 ```
 
-The mod jar is written to `build/libs/durability-guard-1.0.0+26.3.jar`. Put it in `.minecraft/mods` together with Fabric API (Fabric Loader 0.19.5+). Mod Menu is optional.
+The mod jar is written to `build/libs/durability-guard-1.1.0+26.4.1.jar`. Put it in `.minecraft/mods` together with Fabric API (Fabric Loader 0.20.1+). Mod Menu is optional.
 
 To test in a dev client: `./gradlew runClient`.
 

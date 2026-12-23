@@ -4,7 +4,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 import dev.durabilityguard.config.GuardConfig;
-import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
@@ -26,7 +25,7 @@ public final class WarningHud {
     private WarningHud() {
     }
 
-    public static void extract(GuiGraphicsExtractor graphics, DeltaTracker deltaTracker) {
+    public static void extract(GuiGraphicsExtractor graphics) {
         GuardConfig config = GuardConfig.get();
         Minecraft minecraft = Minecraft.getInstance();
         LocalPlayer player = minecraft.player;
